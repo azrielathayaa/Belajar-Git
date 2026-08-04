@@ -4,5 +4,5 @@ clone project git/
 #mengecualikan satu file
 log.txt
 
-#mengecualikan semua file html
-*.html
+# #mengecualikan semua file html
+# *.html
