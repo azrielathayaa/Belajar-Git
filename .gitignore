@@ -4,5 +4,7 @@ clone project git/
 #mengecualikan satu file
 log.txt
 
-# #mengecualikan semua file html
-# *.html
+index.ts
+
+#semua file dengan ekstensi py
+*.py
